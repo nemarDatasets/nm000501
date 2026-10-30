@@ -26,11 +26,12 @@ Source: Zhang H, Zhang D, Wu J, Li Y, Lu J, et al. (2026). A Fine-grained Spatio
   copied from the release's `sub-<n>/ieeg/sub-<n>_space-MNI152_*` files (one table per participant, the same for all
   sessions; 128, 128, 256 and 256 contacts). The contact order and names equal the ACPC tables; the EDF label padding
   (trailing blanks) was removed from the names so that they match `channels.tsv`. The release's T1 images are not
-  copied (they are not defaced); use the release for them.
+  copied here; use the release for them.
 - **Channel names keep the release's quotes.** The names are `'G1'`, `'G2'`, ... with literal single quotes, as in the
   release's EDF labels and its own `channels.tsv`/`electrodes.tsv`. They are kept so that `channels.tsv` matches the EDF
   headers; renaming would need new EDF headers (annexed files).
-- **Syllable offsets are not in events.tsv.** The release stores the syllable onsets and offsets only in pickled NumPy
-  (`.npy`, object arrays) files; `events.tsv` has the trial onsets of the audio stimuli. Reading those files requires
-  unpickling, which executes code from the file; they were not converted. Proposed: a reviewed, non-executing reader
-  (opcode-level inspection) and an `offset` column per syllable.
+- **Syllable offsets are not in events.tsv.** `events.tsv` gives each syllable's onset with duration 0. The release
+  keeps the syllable timing per session in NumPy files (`*_task-audio_syllable.npy`, `*_pinyin.npy`, `*_silence.npy`,
+  ...), stored as pickled object arrays; reading them requires unpickling, which executes code from the file, so they
+  were not converted. Proposed: a reviewed, non-executing reader (opcode-level inspection) that fills `duration` from
+  the syllable offsets.
