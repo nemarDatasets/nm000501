@@ -1,0 +1,5 @@
+{
+    "iEEGCoordinateSystem": "MNI152Lin",
+    "iEEGCoordinateUnits": "mm",
+    "iEEGCoordinateSystemDescription": "Electrodes registered to FreeSurfer cvs_avg35_inMNI152 (MNI152 linear space). Copied from the source release (ScienceDB doi:10.57760/sciencedb.27618, V5, sub-04/ieeg/sub-04_space-MNI152_coordsystem.json and _electrodes.tsv); the same table is written for every session of this participant. Names have the EDF label padding removed so that they match channels.tsv."
+}

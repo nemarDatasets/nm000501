@@ -1,0 +1,7 @@
+{
+  "SpatialReference": "cvs_avg35_inMNI152",
+  "size": {
+    "Description": "ECoG contact diameter",
+    "Units": "mm"
+  }
+}
