@@ -1,7 +1,8 @@
-1.0.2 2026-10-16
-  - Signal description corrected: the data are the authors' 70-150 Hz band-passed high-gamma signal (zero mean, about half of the samples negative, 94-96 % of the power in 70-150 Hz in all 20 recordings), not a Hilbert envelope as the release metadata and the earlier README / GeneratedBy said. Data files unchanged.
-  - *_ieeg.json: SoftwareFilters gives the 70-150 Hz band-pass; *_channels.tsv: low_cutoff 70, high_cutoff 150.
-  - dataset_description.json: Version 1.0.2.
+1.0.2 2026-12-31
+  - Name: the title of the source record (doi:10.57760/sciencedb.27618) takes the place of the citation-style name (pull request 2).
+  - Signal description corrected: the data are the 70-150 Hz band-passed high-gamma signal, not a Hilbert envelope as the source's metadata and the earlier README and GeneratedBy said. README: new section at the end; dataset_description.json: GeneratedBy; 20 ieeg.json: SoftwareFilters; 20 channels.tsv: low_cutoff 70 and high_cutoff 150 (pull request 3, reported by Julien Gadonneix, made by Bruno Aristimunha).
+  - 6 electrodes.tsv of sub-01: four blanks behind one contact name removed, so that it equals the name in channels.tsv (pull request 4, Bruno Aristimunha).
+  - No recording changed.
 
 1.0.1 2026-10-16
   - NEMAR release v1.0.1 (git tag v1.0.1).
